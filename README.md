@@ -15,7 +15,7 @@
 
 ###
 
-<h2 align="left">Today, I'm working on my projects with peace of mind </h2>
+<h2 align="left">Today, I'm working on my projects with music </h2>
 
 ###
 
@@ -130,6 +130,14 @@
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="40" alt="google logo"  />
 </div>
+
+###
+
+<h2 align="left">Personal website</h2>
+
+###
+
+<a align="left" target="_blank">https://www.karenchamandchatard.fr/</a>
 
 ###
 
