@@ -133,6 +133,14 @@
 
 ###
 
+<h2 align="left">Personal website</h2>
+
+###
+
+<a align="left" target="_blank">https://www.karenchamandchatard.fr/</a>
+
+###
+
 <h2 align="left">You can also find me here</h2>
 
 ###
