@@ -1,155 +1,65 @@
-
 <div align="center">
-<img height="300" width="100%" src="images/Hey_there.gif" alt="github profile video" />
+  <img width="100%" src="images/banner.webp" alt="Hello there, I'm Karen, web designer and digital consultant" />
 </div>
 
-###
+## About me
 
-<h2 align="left">About me</h2>
+Founder of <a href="https://www.linkedin.com/company/nkae-studio">NKAE STUDIO</a>, an independent design studio based in France.<br>
+I create websites and visual identities for craftspeople, freelancers and small businesses.<br>
+Designer first, front-end enthusiast always: I like things that look good <em>and</em> work well.
 
-###
+## I design with
 
-<p align="left">✨I like developing creative designs and innovative web applications that offer users a unique digital experience.<br>📚 I'm currently learning ... everyday some more, in order to improve my programming skills :)<br>💻 I love working with React and Next.Js, but i'm always ready to discover other frameworks and languages !</p>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" title="Figma" />
+  <img width="12" />
+  <img src="images/icons/affinity.svg" height="40" alt="Affinity" title="Affinity" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="Canva" title="Canva" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ps" height="40" alt="Photoshop" title="Photoshop" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ai" height="40" alt="Illustrator" title="Illustrator" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=pr" height="40" alt="Premiere Pro" title="Premiere Pro" />
+</p>
 
-###
+## I build with
 
-###
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" title="HTML5" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" title="CSS3" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React" />
+  <img width="12" />
+  <img src="images/icons/squarespace.svg" height="40" alt="Squarespace" title="Squarespace" />
+</p>
 
-<h2 align="left">Today, I'm working on my projects with music </h2>
+## Work tools
 
-###
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" title="VS Code" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" title="Git" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" title="GitHub" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cloudflare" height="40" alt="Cloudflare" title="Cloudflare" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="Trello" title="Trello" />
+  <img width="12" />
+  <img src="images/icons/claude.svg" height="40" alt="Claude" title="Claude" />
+</p>
 
-<h2 align="left">Front-end skills</h2>
+## You can also find me here
 
-###
-
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-<img width="17" />
-<img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-<img width="17" />
-<img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="materialui logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original.svg" height="40" alt="yarn logo"  />
-</div>
-
-###
-
-<h2 align="left">Back-end skills</h2>
-
-###
-
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
-<img width="17" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/symfony/symfony-original.svg" height="40" alt="symfony logo"  />
-</div>
-
-###
-
-<h2 align="left">I create designs with</h2>
-
-###
-
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=ps" height="40" alt="adobephotoshop logo"  />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=ai" height="40" alt="adobeillustrator logo"  />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=pr" height="40" alt="adobepremierepro logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-</div>
-
-###
-
-<h2 align="left">Favorite Frameworks & Libraries</h2>
-
-###
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo"  />
-</div>
-
-###
-
-<h2 align="left">Dev Tools</h2>
-
-###
-
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="windows8 logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="40" alt="ubuntu logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" height="40" alt="chrome logo"  />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=vercel" height="40" alt="vercel logo"  />
-</div>
-
-###
-
-<h2 align="left">I stay organized with</h2>
-
-###
-
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" height="40" alt="slack logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="40" alt="google logo"  />
-</div>
-
-###
-
-<h2 align="left">Personal website</h2>
-
-###
-
-<a align="left" target="_blank">https://www.karenchamandchatard.fr/</a>
-
-###
-
-<h2 align="left">You can also find me here</h2>
-
-###
-
-<div align="left">
-<a href="https://www.linkedin.com/in/karen-chamand-chatard/" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-</a>
-</div>
-
-###
-
+<p>
+  <a href="https://nkae.fr"><img src="images/icons/website.svg" height="40" alt="nkae.fr" title="nkae.fr" /></a>
+  <img width="12" />
+  <a href="https://www.linkedin.com/in/karen-chamand/"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" height="40" alt="LinkedIn" title="LinkedIn" /></a>
+  <img width="12" />
+  <a href="https://dribbble.com/Nkae_Studio"><img src="images/icons/dribbble.svg" height="40" alt="Dribbble" title="Dribbble" /></a>
+</p>
